@@ -16,27 +16,7 @@ scaler_data = joblib.load(BASE/"artifacts"/"scaler.joblib")
 scaler = scaler_data["scaler"]
 scale_cols = scaler_data["cols_to_scale"]
 
-"""
-cols_to_scale = ['Age', 'Region', 'Number Of Dependants', 'BMI_Category',
-       'Income_Lakhs', 'Medical History', 'Insurance_Plan',
-       'Gender_Male', 
-       'Smoking_Status_Occasional', 'Smoking_Status_Regular',
-       'Employment_Status_Salaried', 'Employment_Status_Self-Employed']
 
-    Gender  :  ['Male' 'Female']
-Region  :  ['Northwest' 'Southeast' 'Northeast' 'Southwest']
-Marital_status  :  ['Unmarried' 'Married']
-BMI_Category  :  ['Normal' 'Obesity' 'Overweight' 'Underweight']
-Smoking_Status  :  ['No Smoking' 'Regular' 'Occasional' 'Smoking=0' 'Does Not Smoke'
- 'Not Smoking']
-Employment_Status  :  ['Salaried' 'Self-Employed' 'Freelancer']
-Income_Level  :  ['<10L' '10L - 25L' '> 40L' '25L - 40L']
-Medical History  :  ['Diabetes' 'High blood pressure' 'No Disease'
- 'Diabetes & High blood pressure' 'Thyroid' 'Heart disease'
- 'High blood pressure & Heart disease' 'Diabetes & Thyroid'
- 'Diabetes & Heart disease']
-Insurance_Plan  :  ['Bronze' 'Silver' 'Gold']
-"""
 
 categories = {
     "Insurance_Plan" : {'Bronze':0, 'Silver': 1, 'Gold' : 2},
